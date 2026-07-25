@@ -1,0 +1,41 @@
+services:
+  audio-player:
+    build: .
+    ports:
+      - "1902:1902"
+      - "1903:1903"
+      - "1904:1904"
+    volumes:
+      - C:\Users\harsh\Downloads\Harsh-exotel:/app/downloads
+      - ./.streamlit:/app/.streamlit:ro
+    restart: unless-stopped
+    depends_on:
+      - insyt-api
+      - postgres
+
+  insyt-api:
+    build: 
+      context: ../insyt-intelligence
+      dockerfile: Dockerfile
+    ports:
+      - "5105:5105"
+    volumes:
+      - C:\Users\harsh\Downloads\Harsh-exotel:/app/downloads
+    env_file:
+      - .env
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: exotel_user
+      POSTGRES_PASSWORD: exotel_password
+      POSTGRES_DB: exotel_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  db_data:
