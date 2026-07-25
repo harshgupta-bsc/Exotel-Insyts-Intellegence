@@ -12,8 +12,7 @@
 
 Exotel Insyts Intelligence bridges the gap between raw call recordings and actionable business insights. It automates the extraction of call data, processes the audio using cutting-edge AI models, and provides a sleek dashboard to monitor agent performance, customer sentiment, and call resolutions.
 
-<!-- Insert Hero Image Here -->
-*(Provide an image of the dashboard overview here)*
+![Dashboard Hero](assets/dashboard_overview.png)
 
 ## 🏗️ Architecture & Workflow
 
@@ -33,12 +32,10 @@ The platform consists of a **C# .NET API** for robust data ingestion and a **Pyt
 ## 📸 Screenshots
 
 ### Analytics Dashboard
-<!-- Insert Analytics Image Here -->
-*(Provide an image of the Analytics tab showing graphs and KPIs)*
+![Analytics Dashboard](assets/call_analysis.png)
 
 ### Call Player & Deep Dive
-<!-- Insert Call Player Image Here -->
-*(Provide an image of the Audio Player and Transcript view)*
+![Call Player and Transcript](assets/Screenshot%202026-07-22%20161500.png)
 
 ---
 
